@@ -1,0 +1,13 @@
+type Flight = 
+ record {
+   boardingTime: text;
+   departureTime: text;
+   destination: text;
+   flightNumber: text;
+   gate: text;
+   status: text;
+ };
+service : {
+  addFlight: (flight: Flight) -> ();
+  getFlights: () -> (vec Flight) query;
+}

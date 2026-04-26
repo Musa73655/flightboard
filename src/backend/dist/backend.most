@@ -1,0 +1,20 @@
+// Version: 1.0.0
+type Flight__965035688 =
+  {
+    boardingTime : Text;
+    departureTime : Text;
+    destination : Text;
+    flightNumber : Text;
+    gate : Text;
+    status : Text
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable flights :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Flight__965035688]];
+      var elementIndex : Nat__490723111
+    }
+};

@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "General Sans", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 0.5rem;
+
+    --background: 0.98 0 0;
+    --foreground: 0.15 0 0;
+    --card: 0.96 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 0.96 0 0;
+    --popover-foreground: 0.15 0 0;
+
+    --primary: 0.55 0.24 255;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.95 0 0;
+    --secondary-foreground: 0.25 0 0;
+    --muted: 0.9 0 0;
+    --muted-foreground: 0.5 0 0;
+
+    --accent: 0.66 0.15 127;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.63 0.24 22;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0 0;
+    --input: 0.88 0 0;
+    --ring: 0.55 0.24 255;
+
+    --chart-1: 0.66 0.15 127;
+    --chart-2: 0.55 0.24 255;
+    --chart-3: 0.63 0.24 22;
+    --chart-4: 0.72 0.18 192;
+    --chart-5: 0.58 0.22 45;
+
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.55 0.24 255;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.66 0.15 127;
+    --sidebar-accent-foreground: 0.15 0 0;
+    --sidebar-border: 0.88 0 0;
+    --sidebar-ring: 0.55 0.24 255;
+  }
+
+  .dark {
+    /* Exact palette match: #0b0f1a background, #111827 card, #1f2937 header */
+    --background: 0.115 0.018 255;
+    --foreground: 0.97 0 0;
+    --card: 0.165 0.015 255;
+    --card-foreground: 0.97 0 0;
+    --popover: 0.2 0.012 255;
+    --popover-foreground: 0.97 0 0;
+
+    --primary: 0.55 0.24 255;
+    --primary-foreground: 0.97 0 0;
+
+    --secondary: 0.22 0.012 255;
+    --secondary-foreground: 0.85 0 0;
+    --muted: 0.22 0.012 255;
+    --muted-foreground: 0.55 0 0;
+
+    --accent: 0.66 0.15 127;
+    --accent-foreground: 0.97 0 0;
+
+    --destructive: 0.63 0.24 22;
+    --destructive-foreground: 0.97 0 0;
+
+    /* #1f2937 border */
+    --border: 0.265 0.018 255;
+    --input: 0.265 0.018 255;
+    --ring: 0.55 0.24 255;
+
+    --chart-1: 0.66 0.15 127;
+    --chart-2: 0.55 0.24 255;
+    --chart-3: 0.63 0.24 22;
+    --chart-4: 0.72 0.18 192;
+    --chart-5: 0.58 0.22 45;
+
+    /* Table header #1f2937 */
+    --table-header: 0.265 0.018 255;
+
+    --sidebar: 0.165 0.015 255;
+    --sidebar-foreground: 0.97 0 0;
+    --sidebar-primary: 0.55 0.24 255;
+    --sidebar-primary-foreground: 0.165 0.015 255;
+    --sidebar-accent: 0.66 0.15 127;
+    --sidebar-accent-foreground: 0.97 0 0;
+    --sidebar-border: 0.265 0.018 255;
+    --sidebar-ring: 0.55 0.24 255;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Status badge pill styles — exact hex equivalents in OKLCH */
+  .status-boarding {
+    color: #22c55e;
+    border-color: #22c55e;
+  }
+
+  .status-delayed {
+    color: #ef4444;
+    border-color: #ef4444;
+  }
+
+  .status-ontime {
+    color: #3b82f6;
+    border-color: #3b82f6;
+  }
+
+  .status-boarding-bg {
+    background-color: rgba(34, 197, 94, 0.12);
+  }
+
+  .status-delayed-bg {
+    background-color: rgba(239, 68, 68, 0.12);
+  }
+
+  .status-ontime-bg {
+    background-color: rgba(59, 130, 246, 0.12);
+  }
+
+  .row-stripe:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+}

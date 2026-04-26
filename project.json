@@ -1,0 +1,20 @@
+{
+  "overview": "A flight departure board app with a dark theme, showing scheduled flights in a searchable 6-column table with color-coded status indicators for Boarding, Delayed, and On Time flights.",
+  "features": [
+    "6-column flight table (Flight Number, Destination, Gate, Departure Time, Status, Boarding Time)",
+    "Real-time search filtering by flight number or destination",
+    "Color-coded status indicators: Boarding (green), Delayed (red), On Time (blue)",
+    "Dark theme design with #0b0f1a background and styled grid layout",
+    "Sample flight data preloaded on startup"
+  ],
+  "category": "productivity",
+  "tags": [
+    "flight",
+    "departure-board",
+    "airport",
+    "dark-theme",
+    "table",
+    "search"
+  ],
+  "last_updated": "2026-04-26T15:09:27.188Z"
+}
